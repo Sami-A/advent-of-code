@@ -5,7 +5,7 @@ function solveContainerIds(lines){
         counts.set(id, (counts.get(id) ?? 0) + 1);
     }
 
-    const keep3 = (list, entry, compate) =>{
+    const keep3 = (list, entry, compare) =>{
         if(list.length < 3 || compare(entry[1], list[2][1]) < 0){
             list.push(entry);
             list.sort((a,b) => compare(a[1], b[1]));
