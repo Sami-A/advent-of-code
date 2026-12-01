@@ -1,3 +1,6 @@
+//frozen_string_literal: true
+//console.log(solveContainerIds([1, 1, 2, 2, 2, 3, 4, 5, 5, 5, 5]));
+
 function solveContainerIds(lines){
     const counts = new Map();
     for (const line of lines){
